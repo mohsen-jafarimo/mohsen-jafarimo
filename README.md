@@ -1,5 +1,9 @@
 # 💫 About Me:
-Im a software engineer and senior frontend developer <br> <br>coding is cool
+Im a computer science student and freelencer of code <br> <br>
+Frontend and React native developer | exploring machine learning  
+<br> <br>
+Learning and building useful things with code
+<br> <br>coding is cool
 
 
 ## 🌐 Socials:
